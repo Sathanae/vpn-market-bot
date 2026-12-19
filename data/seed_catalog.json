@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "name": "Gonka VPN",
+      "bot_username": "gonka_vpn_bot",
+      "channel_username": "gonka_vpn",
+      "website_url": "https://gonkavpn.ru/",
+      "description": "VLESS + Reality, серверы DE/NL, оплата картами РФ и СБП через ЮKassa, есть пробные 7 дней.",
+      "notes": "По данным сайта есть реферальная программа сервиса (+30 дней за приглашение). Цены проверены 20.12.2026.",
+      "source_url": "https://gonkavpn.ru/",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "1 устройство",
+          "duration_days": 30,
+          "price": 99,
+          "currency": "RUB",
+          "devices": 1,
+          "traffic_gb": null,
+          "source_url": "https://gonkavpn.ru/"
+        },
+        {
+          "title": "5 устройств",
+          "duration_days": 30,
+          "price": 297,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "promo_note": "На сайте также указано: от 3 месяцев — 249 ₽/мес",
+          "source_url": "https://gonkavpn.ru/"
+        },
+        {
+          "title": "5 устройств",
+          "duration_days": 365,
+          "price": 2499,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "source_url": "https://gonkavpn.ru/"
+        }
+      ]
+    },
+    {
+      "name": "YagaVPN",
+      "bot_username": "yagavpn_bot",
+      "channel_username": "yagavpn",
+      "website_url": "https://yagavpn.com/",
+      "description": "Подписка на 30, 60 или 90 дней, до 5 устройств, оплата через ЮKassa, пробный доступ 24 часа в боте.",
+      "notes": "Безлимит действует на обычных серверах; на сервере «Мобильный интернет» лимит 15 ГБ/мес. Цены проверены 20.12.2026.",
+      "source_url": "https://yagavpn.com/",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "До 5 устройств",
+          "duration_days": 30,
+          "price": 249,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "source_url": "https://yagavpn.com/"
+        },
+        {
+          "title": "До 5 устройств",
+          "duration_days": 60,
+          "price": 449,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "source_url": "https://yagavpn.com/"
+        },
+        {
+          "title": "До 5 устройств",
+          "duration_days": 90,
+          "price": 645,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "source_url": "https://yagavpn.com/"
+        }
+      ]
+    },
+    {
+      "name": "Safe Stream VPN",
+      "bot_username": "safe_stream_bot",
+      "website_url": "https://safe-stream.net/",
+      "description": "VPN без ограничений трафика, базовый тариф на 5 устройств, покупка через Telegram-бота.",
+      "notes": "Указаны цены тарифа «Базовый» с сайта; сервис заявляет скидки за длительный срок. Проверено 20.12.2026.",
+      "source_url": "https://safe-stream.net/",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "Базовый (5 устройств)",
+          "duration_days": 30,
+          "price": 299,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "source_url": "https://safe-stream.net/"
+        },
+        {
+          "title": "Базовый (5 устройств)",
+          "duration_days": 90,
+          "price": 810,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "promo_note": "Заявлена скидка 10%",
+          "source_url": "https://safe-stream.net/"
+        },
+        {
+          "title": "Базовый (5 устройств)",
+          "duration_days": 180,
+          "price": 1530,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "promo_note": "Заявлена скидка 15%",
+          "source_url": "https://safe-stream.net/"
+        },
+        {
+          "title": "Базовый (5 устройств)",
+          "duration_days": 365,
+          "price": 2880,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "promo_note": "Заявлена скидка 20%",
+          "source_url": "https://safe-stream.net/"
+        }
+      ]
+    },
+    {
+      "name": "MesaVPN",
+      "bot_username": "mmesavpn_bot",
+      "website_url": "http://www.mesavpn.xyz/",
+      "description": "Reality Protocol, тарифы по числу устройств, есть конструктор тарифа по дням.",
+      "notes": "На сайте указано пополнение через криптовалюту. Цены проверены 20.12.2026.",
+      "source_url": "http://www.mesavpn.xyz/",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "1 устройство",
+          "duration_days": 30,
+          "price": 120,
+          "currency": "RUB",
+          "devices": 1,
+          "traffic_gb": null,
+          "source_url": "http://www.mesavpn.xyz/"
+        },
+        {
+          "title": "3 устройства",
+          "duration_days": 30,
+          "price": 195,
+          "currency": "RUB",
+          "devices": 3,
+          "traffic_gb": null,
+          "source_url": "http://www.mesavpn.xyz/"
+        },
+        {
+          "title": "5 устройств",
+          "duration_days": 30,
+          "price": 285,
+          "currency": "RUB",
+          "devices": 5,
+          "traffic_gb": null,
+          "source_url": "http://www.mesavpn.xyz/"
+        }
+      ]
+    },
+    {
+      "name": "VesnaVPN",
+      "bot_username": "vesnavpnbot",
+      "channel_username": "vesna_vpn",
+      "website_url": "https://vesnagate.site/",
+      "description": "VLESS + Reality, безлимитный трафик, покупка и управление в Telegram-боте, тест 3 дня за 1 ₽.",
+      "notes": "Количество одновременных устройств на витрине сайта не указано. Цены проверены 20.12.2026.",
+      "source_url": "https://vesnagate.site/",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "Стандарт",
+          "duration_days": 30,
+          "price": 99,
+          "currency": "RUB",
+          "traffic_gb": null,
+          "source_url": "https://vesnagate.site/"
+        },
+        {
+          "title": "Стандарт",
+          "duration_days": 90,
+          "price": 249,
+          "currency": "RUB",
+          "traffic_gb": null,
+          "source_url": "https://vesnagate.site/"
+        },
+        {
+          "title": "Тест 3 дня",
+          "duration_days": 3,
+          "price": 1,
+          "currency": "RUB",
+          "is_trial": true,
+          "traffic_gb": null,
+          "promo_note": "Пробный период 3 дня за 1 ₽, не сравнивай как месячную подписку",
+          "source_url": "https://vesnagate.site/"
+        }
+      ]
+    },
+    {
+      "name": "bigwigVPN",
+      "bot_username": "bigwigvpn_bot",
+      "channel_username": "bigwigvpn",
+      "website_url": "https://bigwig.bond/ru/",
+      "description": "VLESS + REALITY, выдача конфигурации в боте для Happ и v2RayTun, оплата в Telegram Stars.",
+      "notes": "Цена указана в Stars (XTR). Чтобы ранжировать с рублёвыми тарифами, задай курс Stars в админке. Проверено 20.12.2026.",
+      "source_url": "https://bigwig.bond/ru/",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "VLESS Reality (Stars)",
+          "duration_days": 30,
+          "price": 150,
+          "currency": "XTR",
+          "traffic_gb": null,
+          "source_url": "https://bigwig.bond/ru/"
+        }
+      ]
+    },
+    {
+      "name": "GenVPN",
+      "bot_username": "gen_vpnbot",
+      "channel_username": "vpngen",
+      "website_url": "https://t.me/vpngen",
+      "description": "Многопользовательский VPN от команды VPN Generator; оплата в боте или мини-аппе, выбор стран.",
+      "notes": "В «Базовом» лимит 100 ГБ в месяц, в VIP — безлимит. Указаны обычные цены из канала без временных акций (на акциях бывают ниже). Проверено 20.12.2026.",
+      "source_url": "https://t.me/s/vpngen",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "GenVPN Базовый",
+          "duration_days": 365,
+          "price": 40,
+          "currency": "EUR",
+          "traffic_gb": 100,
+          "promo_note": "Лимит 100 ГБ в месяц; обычная годовая цена",
+          "source_url": "https://t.me/s/vpngen"
+        },
+        {
+          "title": "GenVPN VIP",
+          "duration_days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "traffic_gb": null,
+          "promo_note": "Обычная цена из канала без акции",
+          "source_url": "https://t.me/s/vpngen"
+        },
+        {
+          "title": "GenVPN VIP",
+          "duration_days": 365,
+          "price": 59.99,
+          "currency": "EUR",
+          "traffic_gb": null,
+          "promo_note": "Обычная цена из канала без акции",
+          "source_url": "https://t.me/s/vpngen"
+        }
+      ]
+    },
+    {
+      "name": "VPN Generator",
+      "bot_username": "vpngeneratorbot",
+      "channel_username": "vpngen",
+      "website_url": "https://t.me/vpngen",
+      "description": "Конструктор собственного VPN («бригада» для своей группы друзей или комьюнити).",
+      "notes": "Это отдельный продукт от GenVPN: ключ создаётся для группы пользователей. Указаны обычные цены VIP-бригады без акции «Чёрной пятницы». Проверено 20.12.2026.",
+      "source_url": "https://t.me/s/vpngen",
+      "is_verified": true,
+      "tariffs": [
+        {
+          "title": "VIP-бригада",
+          "duration_days": 30,
+          "price": 10,
+          "currency": "EUR",
+          "traffic_gb": null,
+          "source_url": "https://t.me/s/vpngen"
+        },
+        {
+          "title": "VIP-бригада",
+          "duration_days": 365,
+          "price": 100,
+          "currency": "EUR",
+          "traffic_gb": null,
+          "source_url": "https://t.me/s/vpngen"
+        }
+      ]
+    },
+    {
+      "name": "VTSLY VPN",
+      "bot_username": "vtslyvpn_bot",
+      "channel_username": "vtsly",
+      "website_url": "https://t.me/vtsly",
+      "description": "VPN-ключи (Happ, v2RayTun, INCY), внутренний баланс, бонусная и реферальная системы внутри сервиса.",
+      "notes": "Бот подтверждён официальным каналом @vtsly. Прайс публикуется внутри бота — цены можно добавить через админку или JSON-импорт.",
+      "source_url": "https://t.me/s/vtsly",
+      "is_verified": true,
+      "tariffs": []
+    }
+  ]
+}
