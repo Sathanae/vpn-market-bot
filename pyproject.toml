@@ -1,0 +1,10 @@
+[project]
+name = "vpn-market-bot"
+version = "1.0.0"
+description = "Telegram-бот-агрегатор VPN-ботов: сравнение цен, реф-ссылки, админка и аналитика"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
