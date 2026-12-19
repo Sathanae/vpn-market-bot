@@ -147,7 +147,7 @@ async def collect_due_alerts(
     db: Database, tariff_ids: Iterable[int] | None = None
 ) -> list[dict[str, Any]]:
     """Находит сработавшие подписки на снижение цены и сразу отключает их, чтобы не спамить."""
-    ids = [int(i) for i in tariff_ids]
+    ids = [int(i) for i in tariff_ids] if tariff_ids is not None else []
     if tariff_ids is not None and not ids:
         return []
     where = "pa.active = 1 AND t.is_active = 1 AND p.is_active = 1 AND t.currency = pa.currency AND t.price <= pa.target_price"
